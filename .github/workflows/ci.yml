@@ -30,7 +30,7 @@ jobs:
       # The step compares the pull request with its base branch, so it runs only on pull requests.
       - name: Check new dependencies for known vulnerabilities
         if: github.event_name == 'pull_request'
-        uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5.0.0
+        uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
 
       # scripts/install-check-tools holds each tool's version and checksum. uv installs the Python version in
       # .python-version and the packages in uv.lock when scripts/check first runs it.
